@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Death Note",
+    "workingPattern": "private-death-note",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 8
+      }
+    ],
+    "totalSeasons": 1,
+    "totalEpisodes": 8
+  },
+  {
+    "title": "Naruto Shippuden",
+    "workingPattern": "naruto-shippuden",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 32
+      }
+    ],
+    "totalSeasons": 1,
+    "totalEpisodes": 32
+  },
+  {
+    "title": "Robotics;Notes",
+    "workingPattern": "roboticsnotes",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 22
+      }
+    ],
+    "totalSeasons": 1,
+    "totalEpisodes": 22
+  },
+  {
+    "title": "YAIBA: Samurai Legend",
+    "workingPattern": "yaiba-samurai-legend",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 20
+      }
+    ],
+    "totalSeasons": 1,
+    "totalEpisodes": 20
+  }
+]

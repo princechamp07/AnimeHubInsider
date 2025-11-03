@@ -1,0 +1,24 @@
+AnimeHubInsider - Hostinger Deployment Package
+Generated: Sun Oct 12 15:07:44 IST 2025
+Build Size: 1.2M
+
+Files included:
+total 40
+drwxr-xr-x  10 sanjeevsharma  staff   320 Oct 12 15:07 .
+drwxr-xr-x  30 sanjeevsharma  staff   960 Oct 12 15:07 ..
+-rw-r--r--   1 sanjeevsharma  staff     0 Oct 12 15:07 DEPLOYMENT_INFO.txt
+-rw-r--r--   1 sanjeevsharma  staff    23 Oct 12 15:07 _redirects
+drwxr-xr-x   4 sanjeevsharma  staff   128 Oct 12 15:07 assets
+drwxr-xr-x   5 sanjeevsharma  staff   160 Oct 12 15:07 data
+-rw-r--r--   1 sanjeevsharma  staff  3640 Oct 12 15:07 index.html
+-rw-r--r--   1 sanjeevsharma  staff   752 Oct 12 15:07 robots.txt
+-rw-r--r--   1 sanjeevsharma  staff   911 Oct 12 15:07 site.webmanifest
+-rw-r--r--   1 sanjeevsharma  staff  1497 Oct 12 15:07 vite.svg
+
+Instructions:
+1. Upload all files to your Hostinger public_html directory
+2. Ensure .htaccess is uploaded (may be hidden)
+3. Set file permissions: 644 for files, 755 for directories
+4. Test your site at your domain
+
+For detailed instructions, see HOSTINGER_FRONTEND_DEPLOYMENT.md

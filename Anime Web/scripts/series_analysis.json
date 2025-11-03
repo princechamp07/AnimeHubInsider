@@ -1,0 +1,71 @@
+{
+  "totalSeries": 46,
+  "seriesWithSeasons": [
+    {
+      "title": "Food Wars! Shokugeki no Soma",
+      "episodeCount": 86,
+      "seasonCount": 5,
+      "pageUrl": "https://watchanimeworld.in/series/food-wars-shokugeki-no-soma/"
+    }
+  ],
+  "potentialMultiSeasonSeries": [
+    {
+      "title": "Robotics;Notes",
+      "episodeCount": 22,
+      "pageUrl": "https://watchanimeworld.in/series/roboticsnotes/"
+    },
+    {
+      "title": "Toilet-Bound Hanako-kun",
+      "episodeCount": 23,
+      "pageUrl": "https://watchanimeworld.in/series/toilet-bound-hanako-kun/"
+    },
+    {
+      "title": "I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
+      "episodeCount": 24,
+      "pageUrl": "https://watchanimeworld.in/series/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths/"
+    },
+    {
+      "title": "Naruto Shippuden",
+      "episodeCount": 33,
+      "pageUrl": "https://watchanimeworld.in/series/naruto-shippuden/"
+    },
+    {
+      "title": "Baki Hanma",
+      "episodeCount": 27,
+      "pageUrl": "https://watchanimeworld.in/series/baki-hanma/"
+    },
+    {
+      "title": "Mighty Monsterwheelies",
+      "episodeCount": 26,
+      "pageUrl": "https://watchanimeworld.in/series/mighty-monsterwheelies/"
+    }
+  ],
+  "seriesWithFewEpisodes": [
+    {
+      "title": "Takopi's Original Sin",
+      "episodeCount": 3,
+      "pageUrl": "https://watchanimeworld.in/series/takopis-original-sin/"
+    },
+    {
+      "title": "My Status as an Assassin Obviously Exceeds the Hero's",
+      "episodeCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/my-status-as-an-assassin-obviously-exceeds-the-heros/"
+    },
+    {
+      "title": "Ranma ½ (2024)",
+      "episodeCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/ranma-%c2%bd-2024/"
+    },
+    {
+      "title": "Let This Grieving Soul Retire",
+      "episodeCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/let-this-grieving-soul-retire/"
+    },
+    {
+      "title": "May I Ask for One Final Thing?",
+      "episodeCount": 2,
+      "pageUrl": "https://watchanimeworld.in/series/may-i-ask-for-one-final-thing/"
+    }
+  ],
+  "timestamp": "2025-10-13T08:38:54.077Z"
+}

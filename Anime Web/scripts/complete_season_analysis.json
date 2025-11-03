@@ -1,0 +1,452 @@
+{
+  "totalSeries": 46,
+  "seriesWithMultipleSeasons": [
+    {
+      "title": "Food Wars! Shokugeki no Soma",
+      "episodeCount": 86,
+      "seasonCount": 5,
+      "pageUrl": "https://watchanimeworld.in/series/food-wars-shokugeki-no-soma/"
+    }
+  ],
+  "seriesWithSingleSeason": [
+    {
+      "title": "Robotics;Notes",
+      "episodeCount": 20,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/roboticsnotes/"
+    },
+    {
+      "title": "Toilet-Bound Hanako-kun",
+      "episodeCount": 10,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/toilet-bound-hanako-kun/"
+    },
+    {
+      "title": "I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
+      "episodeCount": 20,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths/"
+    },
+    {
+      "title": "Naruto Shippuden",
+      "episodeCount": 30,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/naruto-shippuden/"
+    },
+    {
+      "title": "Baki Hanma",
+      "episodeCount": 10,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/baki-hanma/"
+    },
+    {
+      "title": "Mighty Monsterwheelies",
+      "episodeCount": 25,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/mighty-monsterwheelies/"
+    }
+  ],
+  "potentialMultiSeasonSeries": [
+    {
+      "title": "Death Note",
+      "episodeCount": 16,
+      "pageUrl": "https://watchanimeworld.in/series/death-note/"
+    },
+    {
+      "title": "YAIBA: Samurai Legend",
+      "episodeCount": 19,
+      "pageUrl": "https://watchanimeworld.in/series/yaiba-samurai-legend/"
+    },
+    {
+      "title": "Angry Birds: Summer Madness",
+      "episodeCount": 16,
+      "pageUrl": "https://watchanimeworld.in/series/angry-birds-summer-madness/"
+    }
+  ],
+  "seriesWithoutSeasons": [
+    {
+      "title": "Dekin no Mogura: The Earthbound Mole",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/dekin-no-mogura-the-earthbound-mole/"
+    },
+    {
+      "title": "New Saga",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/new-saga/"
+    },
+    {
+      "title": "Reborn as a Vending Machine, I Now Wander the Dungeon",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/reborn-as-a-vending-machine-i-now-wander-the-dungeon/"
+    },
+    {
+      "title": "Takopi's Original Sin",
+      "episodeCount": 3,
+      "pageUrl": "https://watchanimeworld.in/series/takopis-original-sin/"
+    },
+    {
+      "title": "Rent-a-Girlfriend",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/rent-a-girlfriend/"
+    },
+    {
+      "title": "A Couple of Cuckoos",
+      "episodeCount": 11,
+      "pageUrl": "https://watchanimeworld.in/series/a-couple-of-cuckoos/"
+    },
+    {
+      "title": "My Status as an Assassin Obviously Exceeds the Hero's",
+      "episodeCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/my-status-as-an-assassin-obviously-exceeds-the-heros/"
+    },
+    {
+      "title": "Ranma ½ (2024)",
+      "episodeCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/ranma-%c2%bd-2024/"
+    },
+    {
+      "title": "Gachiakuta",
+      "episodeCount": 13,
+      "pageUrl": "https://watchanimeworld.in/series/gachiakuta/"
+    },
+    {
+      "title": "My Dress-Up Darling",
+      "episodeCount": 11,
+      "pageUrl": "https://watchanimeworld.in/series/my-dress-up-darling/"
+    },
+    {
+      "title": "Let This Grieving Soul Retire",
+      "episodeCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/let-this-grieving-soul-retire/"
+    },
+    {
+      "title": "May I Ask for One Final Thing?",
+      "episodeCount": 2,
+      "pageUrl": "https://watchanimeworld.in/series/may-i-ask-for-one-final-thing/"
+    },
+    {
+      "title": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability/"
+    },
+    {
+      "title": "Lord of Mysteries",
+      "episodeCount": 13,
+      "pageUrl": "https://watchanimeworld.in/series/lord-of-mysteries/"
+    },
+    {
+      "title": "After School Dice Club",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/after-school-dice-club/"
+    },
+    {
+      "title": "Ghost in the Shell: Arise",
+      "episodeCount": 5,
+      "pageUrl": "https://watchanimeworld.in/series/ghost-in-the-shell-arise/"
+    },
+    {
+      "title": "Shoot! Goal to the Future",
+      "episodeCount": 13,
+      "pageUrl": "https://watchanimeworld.in/series/shoot-goal-to-the-future/"
+    },
+    {
+      "title": "Pokémon Concierge",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/pokemon-concierge/"
+    },
+    {
+      "title": "I've Been Killing Slimes for 300 Years and Maxed Out My Level",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/ive-been-killing-slimes-for-300-years-and-maxed-out-my-level/"
+    },
+    {
+      "title": "Murder Drones",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/murder-drones/"
+    },
+    {
+      "title": "Devil May Cry",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/devil-may-cry/"
+    },
+    {
+      "title": "Oddballs",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/oddballs/"
+    },
+    {
+      "title": "Wolf King",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/wolf-king/"
+    },
+    {
+      "title": "BLUE EYE SAMURAI",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/blue-eye-samurai/"
+    },
+    {
+      "title": "Agent Elvis",
+      "episodeCount": 10,
+      "pageUrl": "https://watchanimeworld.in/series/agent-elvis/"
+    },
+    {
+      "title": "Sonic Prime",
+      "episodeCount": 7,
+      "pageUrl": "https://watchanimeworld.in/series/sonic-prime/"
+    },
+    {
+      "title": "Farzar",
+      "episodeCount": 10,
+      "pageUrl": "https://watchanimeworld.in/series/farzar/"
+    },
+    {
+      "title": "Tomb Raider: The Legend of Lara Croft",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/tomb-raider-the-legend-of-lara-croft/"
+    },
+    {
+      "title": "Super Giant Robot Brothers!",
+      "episodeCount": 10,
+      "pageUrl": "https://watchanimeworld.in/series/super-giant-robot-brothers/"
+    },
+    {
+      "title": "Secret Level",
+      "episodeCount": 15,
+      "pageUrl": "https://watchanimeworld.in/series/secret-level/"
+    },
+    {
+      "title": "Scott Pilgrim Takes Off",
+      "episodeCount": 6,
+      "pageUrl": "https://watchanimeworld.in/series/scott-pilgrim-takes-off/"
+    },
+    {
+      "title": "Sausage Party: Foodtopia",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/sausage-party-foodtopia/"
+    },
+    {
+      "title": "Jurassic World: Chaos Theory",
+      "episodeCount": 10,
+      "pageUrl": "https://watchanimeworld.in/series/jurassic-world-chaos-theory/"
+    },
+    {
+      "title": "Maya and the Three",
+      "episodeCount": 9,
+      "pageUrl": "https://watchanimeworld.in/series/maya-and-the-three/"
+    },
+    {
+      "title": "Hazbin Hotel",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/hazbin-hotel/"
+    },
+    {
+      "title": "Captain Laserhawk: A Blood Dragon Remix",
+      "episodeCount": 6,
+      "pageUrl": "https://watchanimeworld.in/series/captain-laserhawk-a-blood-dragon-remix/"
+    }
+  ],
+  "seriesToProcess": [
+    {
+      "title": "Robotics;Notes",
+      "episodeCount": 20,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/roboticsnotes/"
+    },
+    {
+      "title": "Toilet-Bound Hanako-kun",
+      "episodeCount": 10,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/toilet-bound-hanako-kun/"
+    },
+    {
+      "title": "I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
+      "episodeCount": 20,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths/"
+    },
+    {
+      "title": "Naruto Shippuden",
+      "episodeCount": 30,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/naruto-shippuden/"
+    },
+    {
+      "title": "Baki Hanma",
+      "episodeCount": 10,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/baki-hanma/"
+    },
+    {
+      "title": "Mighty Monsterwheelies",
+      "episodeCount": 25,
+      "seasonCount": 1,
+      "pageUrl": "https://watchanimeworld.in/series/mighty-monsterwheelies/"
+    },
+    {
+      "title": "Death Note",
+      "episodeCount": 16,
+      "pageUrl": "https://watchanimeworld.in/series/death-note/"
+    },
+    {
+      "title": "YAIBA: Samurai Legend",
+      "episodeCount": 19,
+      "pageUrl": "https://watchanimeworld.in/series/yaiba-samurai-legend/"
+    },
+    {
+      "title": "Angry Birds: Summer Madness",
+      "episodeCount": 16,
+      "pageUrl": "https://watchanimeworld.in/series/angry-birds-summer-madness/"
+    },
+    {
+      "title": "Dekin no Mogura: The Earthbound Mole",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/dekin-no-mogura-the-earthbound-mole/"
+    },
+    {
+      "title": "New Saga",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/new-saga/"
+    },
+    {
+      "title": "Reborn as a Vending Machine, I Now Wander the Dungeon",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/reborn-as-a-vending-machine-i-now-wander-the-dungeon/"
+    },
+    {
+      "title": "Rent-a-Girlfriend",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/rent-a-girlfriend/"
+    },
+    {
+      "title": "A Couple of Cuckoos",
+      "episodeCount": 11,
+      "pageUrl": "https://watchanimeworld.in/series/a-couple-of-cuckoos/"
+    },
+    {
+      "title": "Gachiakuta",
+      "episodeCount": 13,
+      "pageUrl": "https://watchanimeworld.in/series/gachiakuta/"
+    },
+    {
+      "title": "My Dress-Up Darling",
+      "episodeCount": 11,
+      "pageUrl": "https://watchanimeworld.in/series/my-dress-up-darling/"
+    },
+    {
+      "title": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability/"
+    },
+    {
+      "title": "Lord of Mysteries",
+      "episodeCount": 13,
+      "pageUrl": "https://watchanimeworld.in/series/lord-of-mysteries/"
+    },
+    {
+      "title": "After School Dice Club",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/after-school-dice-club/"
+    },
+    {
+      "title": "Shoot! Goal to the Future",
+      "episodeCount": 13,
+      "pageUrl": "https://watchanimeworld.in/series/shoot-goal-to-the-future/"
+    },
+    {
+      "title": "Pokémon Concierge",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/pokemon-concierge/"
+    },
+    {
+      "title": "I've Been Killing Slimes for 300 Years and Maxed Out My Level",
+      "episodeCount": 12,
+      "pageUrl": "https://watchanimeworld.in/series/ive-been-killing-slimes-for-300-years-and-maxed-out-my-level/"
+    },
+    {
+      "title": "Murder Drones",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/murder-drones/"
+    },
+    {
+      "title": "Devil May Cry",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/devil-may-cry/"
+    },
+    {
+      "title": "Oddballs",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/oddballs/"
+    },
+    {
+      "title": "Wolf King",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/wolf-king/"
+    },
+    {
+      "title": "BLUE EYE SAMURAI",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/blue-eye-samurai/"
+    },
+    {
+      "title": "Agent Elvis",
+      "episodeCount": 10,
+      "pageUrl": "https://watchanimeworld.in/series/agent-elvis/"
+    },
+    {
+      "title": "Sonic Prime",
+      "episodeCount": 7,
+      "pageUrl": "https://watchanimeworld.in/series/sonic-prime/"
+    },
+    {
+      "title": "Farzar",
+      "episodeCount": 10,
+      "pageUrl": "https://watchanimeworld.in/series/farzar/"
+    },
+    {
+      "title": "Tomb Raider: The Legend of Lara Croft",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/tomb-raider-the-legend-of-lara-croft/"
+    },
+    {
+      "title": "Super Giant Robot Brothers!",
+      "episodeCount": 10,
+      "pageUrl": "https://watchanimeworld.in/series/super-giant-robot-brothers/"
+    },
+    {
+      "title": "Secret Level",
+      "episodeCount": 15,
+      "pageUrl": "https://watchanimeworld.in/series/secret-level/"
+    },
+    {
+      "title": "Scott Pilgrim Takes Off",
+      "episodeCount": 6,
+      "pageUrl": "https://watchanimeworld.in/series/scott-pilgrim-takes-off/"
+    },
+    {
+      "title": "Sausage Party: Foodtopia",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/sausage-party-foodtopia/"
+    },
+    {
+      "title": "Jurassic World: Chaos Theory",
+      "episodeCount": 10,
+      "pageUrl": "https://watchanimeworld.in/series/jurassic-world-chaos-theory/"
+    },
+    {
+      "title": "Maya and the Three",
+      "episodeCount": 9,
+      "pageUrl": "https://watchanimeworld.in/series/maya-and-the-three/"
+    },
+    {
+      "title": "Hazbin Hotel",
+      "episodeCount": 8,
+      "pageUrl": "https://watchanimeworld.in/series/hazbin-hotel/"
+    },
+    {
+      "title": "Captain Laserhawk: A Blood Dragon Remix",
+      "episodeCount": 6,
+      "pageUrl": "https://watchanimeworld.in/series/captain-laserhawk-a-blood-dragon-remix/"
+    }
+  ],
+  "timestamp": "2025-10-13T08:50:53.073Z"
+}
